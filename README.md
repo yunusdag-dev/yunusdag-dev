@@ -1,9 +1,9 @@
-# Merhaba, Ben Yunus Dağ 👋 | Hi, I'm Yunus Dağ
+# Merhaba, Ben Yunus Dağ | Hi, I'm Yunus Dağ
 
-**Kamu Enerji Sektörü Çalışanı • Bilgisayar Programcılığı Öğrencisi (Hedef: Bilgisayar Mühendisliği) • Veri Analisti Adayı (Aspiring Data Analyst)**  
+**Kamu Enerji Sektörü Çalışanı • Bilgisayar Programcılığı Öğrencisi (Hedef: Bilgisayar Mühendisliği) • Veri Mühendisi Adayı (Aspiring Data Analyst)**  
 📍 *İzmir, Türkiye*
 
-Kamu enerji sektöründe görev yaparken aynı zamanda **Bilgisayar Programcılığı** eğitimime devam ediyor (dikey geçiş ile **Bilgisayar Mühendisliği** hedefiyle) ve **Veri Analitiği (Data Analysis) & Veri Boru Hatları (ETL)** alanında gerçek dünya problemlerini çözen projeler geliştiriyorum.
+Kamu enerji sektöründe görev yaparken aynı zamanda **Bilgisayar Programcılığı** eğitimime devam ediyor (dikey geçiş ile **Bilgisayar Mühendisliği** hedefiyle) ve **Veri Analitiği ve Mühendisliği (Data Analysis & Engineering) & Veri Boru Hatları (ETL)** alanında gerçek dünya problemlerini çözen projeler geliştiriyorum.
 
 I work in the public energy sector while actively studying **Computer Programming** (on track toward **Computer Engineering**) and focusing on the **Data Analyst** career path — building practical data analysis, financial/behavioral analytics, and workflow automation projects with Python and SQL.
 
@@ -17,7 +17,7 @@ I work in the public energy sector while actively studying **Computer Programmin
 
 ---
 
-## 🚀 Öne Çıkan Projeler (Featured Projects)
+## Öne Çıkan Projeler (Featured Projects)
 
 ### 1. 📊 [TEFAS Yatırım Fonları Performans, Risk ve RFM Analitik Pipeline](https://github.com/yunusdag-dev/tefas-fund-analytics-pipeline)
 > **Python 3.12 • Pandas • NumPy • SQLAlchemy • Plotly • Pytest • GitHub Actions**
