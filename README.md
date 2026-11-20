@@ -33,6 +33,11 @@ I work in the public energy sector while actively studying **Computer Programmin
 > **JavaScript • Electron • Node.js**
 - Kişisel gelir, gider ve tasarruf hedeflerini kategorik olarak izlemek ve analiz etmek için geliştirilmiş masaüstü finans uygulaması.
 
+### 4. 🚛 [Makine İkmal Hakediş — Araç/Sürücü Hakediş ve Bordro Hesaplama Uygulaması](https://github.com/yunusdag-dev/makine-ikmal-hakedis)
+> **TypeScript • Electron • React • SQLite (sql.js) • ExcelJS • Vitest**
+- Araç kiralama ve sürücü hizmet alımı hakedişlerini, puantaj, fiyat farkı ve bordro hesaplarıyla birlikte üreten; Excel çıktılarını **kuruşu kuruşuna** doğrulayan kurulumsuz masaüstü uygulaması.
+- Dönem bazlı sürümlü parametreler, yüzdeli toplu zam ve ödeme kalemlerini aç/kapat özelliği, rol bazlı çok kullanıcılı kullanım, otomatik yedek ve kurtarma, hata günlüğü ile T.C. no maskeleme içerir.
+
 ---
 
 ## 📈 Odaklandığım Gelişim Alanları (Current Learning Path)
