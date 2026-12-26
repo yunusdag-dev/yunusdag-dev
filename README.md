@@ -1,7 +1,7 @@
 # Merhaba, Ben Yunus Dağ | Hi, I'm Yunus Dağ
 
 **Kamu Enerji Sektörü Çalışanı • Veri Mühendisi Adayı (Aspiring Data Analyst)**  
-📍 *İzmir, Türkiye*
+*İzmir, Türkiye*
 
 Kamu enerji sektöründe görev yaparken aynı zamanda **Veri Analitiği ve Mühendisliği (Data Analysis & Engineering) & Veri Boru Hatları (ETL)** alanında gerçek dünya problemlerini çözen projeler geliştiriyorum.
 
@@ -9,7 +9,17 @@ I work in the public energy sector while actively studying and focusing on the *
 
 ---
 
-## 🛠️ Teknik Yetkinlikler & Araçlar (Tech Stack)
+## İlgi Alanları (Interests)
+- **Yapay zeka ile yazılım geliştirme** (AI-assisted software development)
+- **Veri boru hattı (pipeline) kurma:** ETL, otomatik test ve CI/CD süreçleri
+- Veri analitiği, finansal analiz ve iş akışı otomasyonu
+
+## Hobiler (Hobbies)
+- **Oyun geliştirme:** Hobi olarak oyun geliştiriyorum ve bu süreçte yapay zeka destekli geliştirme araçlarından yararlanıyorum. (Game development as a hobby, built with AI-assisted workflows.)
+
+---
+
+## Teknik Yetkinlikler & Araçlar (Tech Stack)
 
 - **Veri Analizi & Görselleştirme:** `Python 3.12`, `Pandas`, `NumPy`, `Plotly`, `Jupyter Notebook`, `RFM Segmentasyonu`, `Finansal Risk Metrikleri (Sharpe / Sortino / Drawdown)`
 - **Veritabanı & Veri Hattı (ETL):** `SQL`, `PostgreSQL`, `SQLite`, `SQLAlchemy`, `Veri Temizleme & Modelleme`
@@ -19,34 +29,34 @@ I work in the public energy sector while actively studying and focusing on the *
 
 ## Öne Çıkan Projeler (Featured Projects)
 
-### 1. 📊 [TEFAS Yatırım Fonları Performans, Risk ve RFM Analitik Pipeline](https://github.com/yunusdag-dev/tefas-fund-analytics-pipeline)
+### 1. [TEFAS Yatırım Fonları Performans, Risk ve RFM Analitik Pipeline](https://github.com/yunusdag-dev/tefas-fund-analytics-pipeline)
 > **Python 3.12 • Pandas • NumPy • SQLAlchemy • Plotly • Pytest • GitHub Actions**
 - Türkiye Elektronik Fon Alım Satım Platformu (**TEFAS**) yatırım fonlarının günlük getiri, yıllıklandırılmış volatilite, **Sharpe Oranı**, **Sortino Oranı** ve **Maksimum Düşüş (Max Drawdown)** metriklerini hesaplayan uçtan uca ETL ve finansal analiz projesi.
 - `Faker (tr_TR)` ile simüle edilen 300 yatırımcının 3.000 alım/satım işlemi üzerinden **Portföy Kar/Zarar (PnL & ROI)** ve **RFM (Recency, Frequency, Monetary)** davranışsal müşteri segmentasyonu (`Champions`, `Loyal Investors`, `Big Spenders`, `At Risk`) gerçekleştirir.
 - İnteraktif `Plotly` **Treemap**, **Donut Chart**, **Monetary vs. Recency Scatter Plot** ve **9/9 geçen `pytest` otomatik test paketi** içerir.
 
-### 2. 🧾 [FaturaTakip — OCR Destekli Fatura Kayıt ve Otomasyon Sistemi](https://github.com/yunusdag-dev/faturatakip)
+### 2. [FaturaTakip — OCR Destekli Fatura Kayıt ve Otomasyon Sistemi](https://github.com/yunusdag-dev/faturatakip)
 > **Python • OCR • PDF İşleme • SQLite • Excel Raporlama • Tkinter**
 - Çok sayfalı PDF belgeleri içinden fatura sayfalarını otomatik tespit eden, OCR ve metin ayrıştırma ile alanları otomatik dolduran, ortak ağ üzerinde çok kullanıcılı `SQLite` veritabanında saklayan ve `Excel` raporları üreten masaüstü iş akışı otomasyonu.
 
-### 3. 💰 [Gelir-Gider App — Bütçe ve Tasarruf Takip Uygulaması](https://github.com/yunusdag-dev/gelir-gider-app)
+### 3. [Gelir-Gider App — Bütçe ve Tasarruf Takip Uygulaması](https://github.com/yunusdag-dev/gelir-gider-app)
 > **JavaScript • Electron • Node.js**
 - Kişisel gelir, gider ve tasarruf hedeflerini kategorik olarak izlemek ve analiz etmek için geliştirilmiş masaüstü finans uygulaması.
 
-### 4. 🚛 [Makine İkmal Hakediş — Araç/Sürücü Hakediş ve Bordro Hesaplama Uygulaması](https://github.com/yunusdag-dev/makine-ikmal-hakedis)
+### 4. [Makine İkmal Hakediş — Araç/Sürücü Hakediş ve Bordro Hesaplama Uygulaması](https://github.com/yunusdag-dev/makine-ikmal-hakedis)
 > **TypeScript • Electron • React • SQLite (sql.js) • ExcelJS • Vitest**
 - Araç kiralama ve sürücü hizmet alımı hakedişlerini, puantaj, fiyat farkı ve bordro hesaplarıyla birlikte üreten; Excel çıktılarını **kuruşu kuruşuna** doğrulayan kurulumsuz masaüstü uygulaması.
 - Dönem bazlı sürümlü parametreler, yüzdeli toplu zam ve ödeme kalemlerini aç/kapat özelliği, rol bazlı çok kullanıcılı kullanım, otomatik yedek ve kurtarma, hata günlüğü ile T.C. no maskeleme içerir.
 
 ---
 
-## 📈 Odaklandığım Gelişim Alanları (Current Learning Path)
+## Odaklandığım Gelişim Alanları (Current Learning Path)
 - İleri seviye **SQL & PostgreSQL** analitik sorguları (Window Functions, CTEs, Indexing)
 - **Python (Pandas, NumPy, Plotly)** ile keşifsel veri analizi (EDA), istatistiksel analiz ve interaktif iş zekası (BI) panelleri
 - Test odaklı (**Pytest**) ve modüler veri boru hatları (ETL)
 
 ---
 
-## 📫 İletişim (Connect with Me)
+## İletişim (Connect with Me)
 - **LinkedIn:** [linkedin.com/in/yunusdag-dev](https://www.linkedin.com/in/yunusdag-dev)
 - **Konum:** İzmir, Türkiye
