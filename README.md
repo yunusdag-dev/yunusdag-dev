@@ -29,27 +29,33 @@ I work in the public energy sector while actively studying and focusing on the *
 
 ## Öne Çıkan Projeler (Featured Projects)
 
-### 1. [Bilge Sancak / Mindcrest — Bilgi Temelli Fetih Oyunu](https://github.com/yunusdag-dev/bilge-sancak)
+### 1. [NEA — YDS, YÖKDİL ve YDT Hazırlık Uygulaması](https://github.com/yunusdag-dev/nea)
+> **React 19 • TypeScript • Vite • Tailwind CSS • Capacitor • Supabase**
+- YDS, YÖKDİL ve YDT'ye hazırlananlar için **reklamsız İngilizce çalışma uygulaması**; Android ve iOS için geliştirme aşamasında.
+- Günlük çalışma planı, konu testleri ve çözümler, kelimeye dokununca anlamını gösteren okuma metinleri, kelime kartları ve istatistikler.
+- Tanıtım sayfası herkese açık, kaynak kod gizlidir.
+
+### 2. [Bilge Sancak / Mindcrest — Bilgi Temelli Fetih Oyunu](https://github.com/yunusdag-dev/bilge-sancak)
 > **React 19 • TypeScript • Vite • Tailwind CSS • Zustand • d3-geo • Vitest**
 - Bilgi temelli, Orta Çağ temalı, gerçek Avrupa, Türkiye ve Orta Doğu haritalı **sıra tabanlı fetih oyunu**.
 - 18 diyara ayrılan **81 bölge**, diyar bonusları, **1v1, 1v2 ve 1v3 bot modları**, düello ve kuşatma mekaniği.
 - Dinamik **TR / EN** dil desteği, otomatik kayıt, Orta Çağ müzikleri ve ses efektleri.
 
-### 2. [TEFAS Yatırım Fonları Performans, Risk ve RFM Analitik Pipeline](https://github.com/yunusdag-dev/tefas-fund-analytics-pipeline)
+### 3. [TEFAS Yatırım Fonları Performans, Risk ve RFM Analitik Pipeline](https://github.com/yunusdag-dev/tefas-fund-analytics-pipeline)
 > **Python 3.12 • Pandas • NumPy • SQLAlchemy • Plotly • Pytest • GitHub Actions**
 - Türkiye Elektronik Fon Alım Satım Platformu (**TEFAS**) yatırım fonlarının günlük getiri, yıllıklandırılmış volatilite, **Sharpe Oranı**, **Sortino Oranı** ve **Maksimum Düşüş (Max Drawdown)** metriklerini hesaplayan uçtan uca ETL ve finansal analiz projesi.
 - `Faker (tr_TR)` ile simüle edilen 300 yatırımcının 3.000 alım/satım işlemi üzerinden **Portföy Kar/Zarar (PnL & ROI)** ve **RFM (Recency, Frequency, Monetary)** davranışsal müşteri segmentasyonu (`Champions`, `Loyal Investors`, `Big Spenders`, `At Risk`) gerçekleştirir.
 - İnteraktif `Plotly` **Treemap**, **Donut Chart**, **Monetary vs. Recency Scatter Plot** ve **9/9 geçen `pytest` otomatik test paketi** içerir.
 
-### 3. [FaturaTakip — OCR Destekli Fatura Kayıt ve Otomasyon Sistemi](https://github.com/yunusdag-dev/faturatakip)
+### 4. [FaturaTakip — OCR Destekli Fatura Kayıt ve Otomasyon Sistemi](https://github.com/yunusdag-dev/faturatakip)
 > **Python • OCR • PDF İşleme • SQLite • Excel Raporlama • Tkinter**
 - Çok sayfalı PDF belgeleri içinden fatura sayfalarını otomatik tespit eden, OCR ve metin ayrıştırma ile alanları otomatik dolduran, ortak ağ üzerinde çok kullanıcılı `SQLite` veritabanında saklayan ve `Excel` raporları üreten masaüstü iş akışı otomasyonu.
 
-### 4. [Gelir-Gider App — Bütçe ve Tasarruf Takip Uygulaması](https://github.com/yunusdag-dev/gelir-gider-app)
+### 5. [Gelir-Gider App — Bütçe ve Tasarruf Takip Uygulaması](https://github.com/yunusdag-dev/gelir-gider-app)
 > **JavaScript • Electron • Node.js**
 - Kişisel gelir, gider ve tasarruf hedeflerini kategorik olarak izlemek ve analiz etmek için geliştirilmiş masaüstü finans uygulaması.
 
-### 5. [Makine İkmal Hakediş — Araç/Sürücü Hakediş ve Bordro Hesaplama Uygulaması](https://github.com/yunusdag-dev/makine-ikmal-hakedis)
+### 6. [Makine İkmal Hakediş — Araç/Sürücü Hakediş ve Bordro Hesaplama Uygulaması](https://github.com/yunusdag-dev/makine-ikmal-hakedis)
 > **TypeScript • Electron • React • SQLite (sql.js) • ExcelJS • Vitest**
 - Araç kiralama ve sürücü hizmet alımı hakedişlerini, puantaj, fiyat farkı ve bordro hesaplarıyla birlikte üreten; Excel çıktılarını **kuruşu kuruşuna** doğrulayan kurulumsuz masaüstü uygulaması.
 - Dönem bazlı sürümlü parametreler, yüzdeli toplu zam ve ödeme kalemlerini aç/kapat özelliği, rol bazlı çok kullanıcılı kullanım, otomatik yedek ve kurtarma, hata günlüğü ile T.C. no maskeleme içerir.
