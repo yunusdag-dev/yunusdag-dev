@@ -29,11 +29,16 @@ I work in the public energy sector while actively studying and focusing on the *
 
 ## Öne Çıkan Projeler (Featured Projects)
 
-### 1. [NEA — YDS, YÖKDİL ve YDT Hazırlık Uygulaması](https://github.com/yunusdag-dev/nea)
-> **React 19 • TypeScript • Vite • Tailwind CSS • Capacitor • Supabase**
-- YDS, YÖKDİL ve YDT'ye hazırlananlar için **reklamsız İngilizce çalışma uygulaması**; Android ve iOS için geliştirme aşamasında.
-- Günlük çalışma planı, konu testleri ve çözümler, kelimeye dokununca anlamını gösteren okuma metinleri, kelime kartları ve istatistikler.
-- Tanıtım sayfası herkese açık, kaynak kod gizlidir.
+### 1. [NEA — KPSS, YDS, YÖKDİL ve YDT](https://github.com/yunusdag-dev/nea)
+
+**Nitelikli Eğitim Asistanı** kapsamında Android ve iOS için iki mobil uygulama geliştiriyorum.
+
+- **KPSS Genel Kültür ve Güncel Bilgiler** — Tarih, coğrafya, vatandaşlık ve güncel bilgiler için açıklamalı sorular, görselli bilgi kartları, haritalar ve denemeler.
+- **YDS, YÖKDİL ve YDT** — İngilizce okuma metinleri, dokunarak kelime anlamı öğrenme, kişisel kelime defteri ve günlük çalışma planı.
+
+[![NEA KPSS uygulamasından üç ekran](https://raw.githubusercontent.com/yunusdag-dev/nea/main/kpss.png)](https://github.com/yunusdag-dev/nea)
+
+[Tüm arayüzleri ve özellikleri incele →](https://github.com/yunusdag-dev/nea)
 
 ### 2. [Bilge Sancak / Mindcrest — Bilgi Temelli Fetih Oyunu](https://github.com/yunusdag-dev/bilge-sancak)
 > **React 19 • TypeScript • Vite • Tailwind CSS • Zustand • d3-geo • Vitest**
